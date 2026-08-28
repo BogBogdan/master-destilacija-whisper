@@ -1,0 +1,56 @@
+# --- Podaci i transkripti ---
+# Ne idu u repozitorijum zbog autorskih prava nad snimcima i zastite podataka
+# o licnosti govornika. Tu spadaju i izvedeni fajlovi koji sadrze transkripte
+# ili vektore boje glasa.
+datasets/
+results/
+serbian_multi_dataset/
+*.pkl
+*.jsonl
+*.npy
+*.wav
+*.mp3
+*.flac
+
+# --- Modeli i kontrolne tacke ---
+models/
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+checkpoint-*/
+whisper-tiny-serbian-stt/
+whisper-tiny-distilled-serbian/
+teacher_logits/
+logiti/
+datafilters/tmp/
+
+# --- Izlaz eksperimenata ---
+final_error_relearning/podaci/
+final_error_relearning/staro_*/
+izvestaj_*.json
+test_izvestaji*/
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+huggingface_gpu_env/
+huggingface_312_env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Alati i radni fajlovi ---
+.vscode/
+.idea/
+izbaciti/
+za_upload/
+staro_*/
+*.docx
+*.doc
+~$*
+.DS_Store
+Thumbs.db
